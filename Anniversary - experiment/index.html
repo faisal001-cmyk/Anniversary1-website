@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Happy 2nd Anniversary ❤️</title>
+
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet"></head>
+
+<body>
+
+    <div id="letterOverlay" aria-hidden="true">
+    <article class="love-letter-card" role="dialog" aria-label="Love letter">
+        <div class="letter-pages">
+            <section class="letter-page cover-page active">
+                <p class="letter-kicker typewriter" data-text="For My Dearest Humi ❤️"></p>
+                <div class="letter-rule"></div>
+                <h2 class="typewriter" data-text="A story written|not with ink,|but with memories."></h2>
+                <p class="signature typewriter" data-text="— Faisal"></p>
+                <p class="swipe-hint">Swipe to begin<span>→</span></p>
+            </section>
+
+            <section class="letter-page chapter-page">
+                <p class="chapter-number">Chapter One</p>
+                <h2 class="typewriter" data-text="Meri Pyaari Humi,"></h2>
+                <div class="letter-rule"></div>
+                <p class="chapter-copy typewriter" data-text="Kabhi kabhi zindagi ke sabse khoobsurat safar ek chhoti si mulaqat se shuru hote hain. Hamari kahani bhi kuch aisi hi thi. Ap mujhe kitni baar milne ke liye bulati thi, aur har baar main kisi na kisi bahane se mana kar deta tha. Lekin uss din pata nahi kyun, maine &quot;haan&quot; keh diya... aur shayad wahi meri zindagi ka sabse khoobsurat faisla tha."></p>
+                <p class="chapter-copy typewriter" data-text="Hamara black dress code pehle se hi decide tha. Ap black dress mein itni khoobsurat lag rahi thi ki kuch lamhon ke liye meri nazar bas ap par hi ruk gayi. Halki si baarish, woh shaam, meri ghabrahat, apke liye laye hue gifts, ring ka mere haath se gir jaana aur phir ulta pehna dena... aaj bhi yeh sab yaad karke chehre par muskurahat aa jaati hai."></p>
+                <p class="chapter-copy typewriter" data-text="Uske baad jo hua, usne sirf uss shaam ko nahi... meri poori zindagi ko badal diya. Aaj bhi dil yahi kehta hai..."></p>
+                <p class="chapter-quote typewriter" data-text="&quot;Kabhi kabhi ek mulaqat hi kaafi hoti hai, poori zindagi badal dene ke liye.&quot; ❤️"></p>
+                <p class="swipe-hint">Swipe for the next page<span>→</span></p>
+            </section>
+
+            <section class="letter-page chapter-page">
+                <p class="chapter-number">Chapter Two</p>
+                <h2 class="typewriter" data-text="The memories we keep"></h2>
+                <div class="letter-rule"></div>
+                <p class="chapter-copy typewriter" data-text="Uss ek mulaqat ke baad pata hi nahi chala ki ap meri aadat kab ban gayi. Har din apse baat karna, apse milne ka intezaar karna aur apki ek chhoti si smile se poora din achha ho jaana... yeh sab meri zindagi ka hissa ban gaya."></p>
+                <p class="chapter-copy typewriter" data-text="Shayad isi liye aaj bhi apki har photo mere paas sambhal kar rakhi hui hai. Har tasveer sirf ek photo nahi, balki ek khoobsurat yaad hai jo mujhe hamesha apke aur bhi kareeb le aati hai. Mujhe apki muskurahat, apki masoomiyat, apka hijab, apka dil... aur sabse zyada apka woh andaaz pasand hai jisme ap bina kuch kahe bhi mujhe sukoon de deti hain."></p>
+                <p class="chapter-copy typewriter" data-text="Main bas itna chahta hoon ki aane wale har saal, har khushi aur har nayi yaad hum isi tarah saath milkar banayein. Agar meri zindagi ki sabse khoobsurat cheez ka naam poocha jaaye, toh bina soche mera jawab hamesha sirf ek hi hoga..."></p>
+                <p class="chapter-quote typewriter" data-text="Humi. ❤️|Happy 2nd Anniversary, Meri Pyaari Humi.|Hamesha Sirf Apka,|Faisal ❤️"></p>
+                <p class="swipe-hint">Swipe for the final page<span>→</span></p>
+            </section>
+
+            <section class="letter-page finale-page">
+                <p class="chapter-number">Always</p>
+                <h2 class="typewriter" data-text="And the story continues..."></h2>
+                <div class="letter-rule"></div>
+                <p class="chapter-copy typewriter" data-text="I love you so much, Humi. ❤️|No matter what life brings, I will always be there for you. 💕"></p>
+                <p class="signature typewriter" data-text="Forever yours,|Faisal"></p>
+                <button id="reliveMemories" type="button">Relive Our Memories ❤️</button>
+            </section>
+        </div>
+    </article>
+    </div>
+
+    <section id="memoryExperience" aria-hidden="true">
+        <div class="memory-hearts" aria-hidden="true">
+            <span>♥</span><span>♥</span><span>♥</span><span>♥</span>
+            <span>♥</span><span>♥</span><span>♥</span><span>♥</span>
+        </div>
+        <div id="memoryIntro" class="memory-intro"><p id="memoryIntroText"></p></div>
+        <div id="memoryFlash" class="memory-flash"></div>
+        <div id="memoryStage" class="memory-stage"></div>
+        <div id="memoryCaption" class="memory-caption" aria-live="polite"><span></span></div>
+        <div id="memoryFinale" class="memory-finale">
+            <p class="finale-line" data-text="The best memory..."></p>
+            <p class="finale-line" data-text="...is the one we're still creating."></p>
+            <p class="finale-line finale-anniversary" data-text="Happy 2nd Anniversary ❤️"></p>
+            <p class="finale-line" data-text="I love you so much, Humi."></p>
+            <p class="finale-line" data-text="Forever and always."></p>
+            <p class="finale-line finale-signature" data-text="— Faisal ❤️"></p>
+        </div>
+        <audio id="memoryMusic" src="tum-ho.mp3" loop preload="auto"></audio>
+    </section>
+
+<div class="hearts">
+    <span>❤</span>
+    <span>❤</span>
+    <span>❤</span>
+    <span>❤</span>
+    <span>❤</span>
+    <span>❤</span>
+    <span>❤</span>
+    <span>❤</span>
+</div>
+
+
+
+<div class="container">
+
+<h3>💖 2nd Anniversary 💖</h3>
+
+<h1>Happy<br>Anniversary</h1>
+
+<h2>Humi ❤️</h2>
+
+<img src="image/couple.png" class="couple">
+
+<p class="question">
+Ready for a little surprise? 💖
+</p>
+
+<div class="buttons">
+    <button id="yes">YES ❤️</button>
+    <button id="no">NO 😅</button>
+</div>
+
+</div>
+
+<div id="loveMeter" class="hidden">
+
+    <h2>❤️ Love Jar ❤️</h2>
+
+<div id="jar">
+    <div id="jarFill">
+        <img src="image/imagereveal.jpg" id="revealImage">
+    </div>
+</div>
+
+    <p id="percent">0%</p>
+
+    <button id="heartBtn">Fill Our Love ❤️</button>
+
+    <p id="memoryQuote">
+    "The day I held your hand for the first time, my world found its colors." ❤️
+</p>
+
+<button id="continueBtn">Continue ❤️</button>
+
+</div>
+
+<!-- Cinematic Intro -->
+<div id="introScene" class="hidden">
+
+    <div class="stars"></div>
+
+    <div class="introText">
+        <p class="line">Close your eyes... ❤️</p>
+        <p class="line">Take a deep breath...</p>
+        <p class="line">I made something just for you.</p>
+    </div>
+
+</div>
+
+<!-- Bouquet Page -->
+
+<div id="bouquetPage" class="hidden">
+
+    <h2 class="giftTitle">
+        A Little Gift For You ❤️
+    </h2>
+
+    <div id="bouquetContainer">
+        <img id="bouquetImg"
+             src="image/bouquet.png"
+             alt="Bouquet">
+    </div>
+
+    <p class="bouquetText">
+        This bouquet is for the most beautiful girl in my life ❤️
+    </p>
+
+<button id="ribbonBtn">
+    🎀 Open My Heart
+</button>
+
+</div>
+
+<!-- ================= ENVELOPE PAGE ================= -->
+
+<div id="envelopePage" class="hidden">
+
+    <h2 class="giftTitle">
+        One More Surprise ❤️
+    </h2>
+
+    <div id="envelope">
+
+    <!-- Body -->
+    <div class="env-body">
+
+    <div class="left-pocket"></div>
+
+    <div class="right-pocket"></div>
+
+</div>
+
+    <div class="letter-preview" role="button" tabindex="0" aria-label="Open the letter">
+        <strong>For My Dearest Humi</strong>
+    </div>
+
+<!-- Inner Pocket -->
+
+<svg class="env-inner"
+     viewBox="0 0 600 180"
+     preserveAspectRatio="none">
+
+    <path
+        class="inner-fill"
+        d="
+        M0 0
+
+        L0 0
+
+        C40 25
+        120 95
+        250 155
+
+        L300 185
+
+        L350 155
+
+        C480 95
+        560 25
+        600 0
+
+        Z"/>
+
+    <path
+        class="inner-border"
+        d="
+        M0 0
+
+        C40 25
+        120 95
+        250 155
+
+        L300 185
+
+        L350 155
+
+        C480 95
+        560 25
+        600 0"/>
+</svg>
+
+    <!-- Flap -->
+    <svg class="env-flap" viewBox="0 0 600 220" preserveAspectRatio="none">
+
+    <path
+        class="flap-fill"
+        d="
+        M0 0
+        L600 0
+
+        C585 15
+        520 70
+        360 135
+
+        C320 152
+        280 152
+        240 135
+
+        C80 70
+        15 15
+        0 0
+
+        Z"/>
+
+    <path
+        class="flap-border"
+        d="
+        M0 0
+        L600 0
+
+        C585 15
+        520 70
+        360 135
+
+        C320 152
+        280 152
+        240 135
+
+        C80 70
+        15 15
+        0 0"/>
+
+</svg>
+
+    <!-- Wax -->
+    <button class="seal" type="button" aria-label="Open the envelope">
+        ❤
+    </button>
+
+    <p class="seal-hint">Tap the seal to open</p>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
